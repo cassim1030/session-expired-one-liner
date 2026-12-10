@@ -1,3 +1,4 @@
+// One line, one sting: the system remembered the password, not the work.
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { TextDecoder } from "node:util";
